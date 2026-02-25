@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Pong Arena</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>PONG ARENA</h1>
+
+  <div id="menu">
+    <button onclick="startLocal()">2 Jugadores</button>
+    <button onclick="startAI(0.05)">IA Fácil</button>
+    <button onclick="startAI(0.1)">IA Normal</button>
+    <button onclick="startAI(0.2)">IA Difícil</button>
+  </div>
+
+  <canvas id="game" width="800" height="500"></canvas>
+
+  <script type="module" src="main.js"></script>
+
+</body>
+</html>
